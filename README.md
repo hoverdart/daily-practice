@@ -85,3 +85,20 @@ python scripts/check_reference.py practice/YYYY-MM-DD-language
 ## Curriculum
 
 The core curriculum is in [`curriculum/cs61b.md`](curriculum/cs61b.md). [`CONCEPTS.md`](CONCEPTS.md) is the living review index, and [`PROGRESS.md`](PROGRESS.md) is for periodic summaries of performance.
+
+## Post-finals restart — December 21, 2026
+
+Beginning Monday, December 21, daily practice combines algorithmic coding and system design. All unfinished sessions dated before this restart are retired from the active backlog, not overdue homework. Historical folders, solutions, notes, and attempts are preserved for reference; unfinished problems may be assigned again in a new dated session. Missed sessions do not accumulate as make-up work. Only mark exercises completed when there is evidence of an actual attempt.
+
+Keep the weekday language rotation and three coding difficulties; the hard/stretch exercise is optional. Each new day also includes a `system-design/` directory with an independent problem statement, attempt template, and separate `reference/guide.md`. Attempt the design before reading the reference. Focus on requirements, estimates, data modeling, access patterns, simplest viable architecture, bottlenecks, failure modes, and trade-offs. Challenge assumptions and revise under new constraints.
+
+| Bootcamp week | System design focus |
+|---|---|
+| 1 | Requirements and engineering reasoning |
+| 2 | Data models, databases, access patterns, matching |
+| 3 | Algorithmic design, spatial indexing, 2D memory game |
+| 4 | Real-time collaboration, multiplayer, Google Docs-style editing |
+| 5 | Distributed systems, failure recovery, AI infrastructure |
+| 6 | Unseen mock interviews and weak-spot review |
+
+After week 6, continue adaptive unseen system design practice. Suggested daily budget: 45–60 minutes coding and 45–60 minutes design; Friday can be a longer mock. Track actual attempts and recurring mistakes, not missed days.
