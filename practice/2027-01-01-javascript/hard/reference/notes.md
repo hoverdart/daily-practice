@@ -1,0 +1,5 @@
+# Shortest Introduction Routes — reference notes
+
+Read only after a genuine attempt.
+
+Recognition: unweighted shortest distance plus multiplicity. Brute force enumerate simple paths (exponential); shortest paths never need cycles. BFS discovers distance layers in increasing order. On first discovery of v assign dist[u]+1 and enqueue once; for every edge from layer d to d+1 add ways[u] to ways[v], including edges to already discovered vertices at the correct layer. Ignore same/earlier layer edges. Inductively all predecessors of v at distance d-1 have completed before v is dequeued, and shortest routes partition by their last edge. Start with one empty route. Complexity O(V+E) time and O(V+E) space including adjacency lists; queue uses a head index, not shift(). Reduce on each addition: both terms < modulus, sum <2.1e9, exactly representable by JS Number. Pitfalls: count only first discovery, count longer paths, duplicate enqueue, loops, overflow in other languages. CS61B: BFS, adjacency lists, edge relaxation, queue invariants. Extension: weighted positive edges require a priority queue and careful settlement; zero weights complicate path counting.
